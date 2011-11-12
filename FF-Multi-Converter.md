@@ -1,0 +1,30 @@
+![FF Multi Converter logo](http://desmond.imageshack.us/Himg221/scaled.php?server=221&filename=ffmulticonverter.png&res=medium)
+
+Ο FF Multi Converter είναι μια γραφική εφαρμογή γραμμένη σε Python2 και PyQt4 με την οποία μπορείτε να μετατρέψετε αρχεία Video, Ήχου, Εικόνας και Έγγραφα κειμένου σε διάφορες διαφορετικές επεκτάσεις. Το πρόγραμμα χρησιμοποιεί και συνδυάζει τον ffmpeg (για αρχεία Video/Ήχου), την βιβλιοθήκη PIL (για μετατροπές εικόνων) καθώς και την σουίτα Open/Libre office μέσω του unoconv (για έγγραφα κειμένου).
+
+H εφαρμογή είναι διαθέσιμη μόνο σε συστήματα Linux.
+
+## Απαιτήσεις
+Python2, PyQt4, ffmpeg, unoconv, Open/Libre office
+
+Σε σύστημα Ubuntu για εγκατάσταση των παραπάνω εξαρτήσεων δίνουμε:
+
+`sudo apt-get install python-qt4 ffmpeg unoconv`
+
+Ο python interpreter και η σουίτα LibreOffice είναι ήδη εγκατεστημένα.
+
+## Λήψη και εγκατάσταση
+
+Λήψη από: https://github.com/Ilias95/FF-Multi-Converter/tarball/master και αφού μεταβείτε στον κατάλογο του προγράμματος εκτελείτε: `sudo ./setup.py install`
+
+Εναλλακτικά εκτελείτε την παρακάτω εντολή σε μία γραμμή:
+
+`cd ; rm -rf Ilias95-FF-Multi* ; wget https://github.com/Ilias95/FF-Multi-Converter/tarball/master -O ffmulticonverter1.0.tar.gz ; tar xzf ffmulticonverter1.0.tar.gz ; cd Ilias95-FF-Multi* ; sudo ./setup.py install`
+
+## Free Software
+
+* Copyright (C) 2011 Ηλίας Σταμάτης <il.stam@yahoo.gr> 
+* Άδεια χρήσης: [GPL 3](http://www.gnu.org/copyleft/gpl.html)
+* Κώδικας: https://github.com/Ilias95/FF-Multi-Converter
+
+Current Version: 1.0

@@ -28,3 +28,5 @@ Python2, PyQt4, ffmpeg, unoconv, Open/Libre office
 * Κώδικας: https://github.com/Ilias95/FF-Multi-Converter
 
 Current Version: 1.0
+
+![ffmulticonverter-image1](http://desmond.imageshack.us/Himg17/scaled.php?server=17&filename=ffmulticonverter1.png&res=medium)

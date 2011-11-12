@@ -22,6 +22,7 @@ Python2, PyQt4, ffmpeg, unoconv, Open/Libre office
 
 `cd ; rm -rf Ilias95-FF-Multi* ; wget https://github.com/Ilias95/FF-Multi-Converter/tarball/master -O ffmulticonverter1.0.tar.gz ; tar xzf ffmulticonverter1.0.tar.gz ; cd Ilias95-FF-Multi* ; sudo ./setup.py install`
 
+Θα βρείτε την εφαρμογή στο μενού Εφαρμογές του Gnome/Unity ή εκτελείτε δίνοντας ffmulticonverter σε τερματικό.
 ## Free Software
 
 * Copyright (C) 2011 Ηλίας Σταμάτης <il.stam@yahoo.gr> 

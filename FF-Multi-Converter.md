@@ -25,12 +25,12 @@ Python2, PyQt4, ffmpeg, unoconv, Open/Libre office
 Θα βρείτε την εφαρμογή στο μενού Εφαρμογές του Gnome/Unity ή εκτελείτε δίνοντας ffmulticonverter σε τερματικό.
 ## Free Software
 
-* Copyright (C) 2011 Ηλίας Σταμάτης <il.stam@yahoo.gr> 
+* Copyright (C) 2011 Ηλίας Σταμάτης < il.stam@yahoo.gr > 
 * Άδεια χρήσης: [GPL 3](http://www.gnu.org/copyleft/gpl.html)
 * Κώδικας: https://github.com/Ilias95/FF-Multi-Converter
 
-Current Version: 1.0
+Current Version: 1.0.2
 
-![ffmulticonverter-image1](http://desmond.imageshack.us/Himg17/scaled.php?server=17&filename=ffmulticonverter1.png&res=medium)
+![ffmulticonverter-image1](http://desmond.imageshack.us/Himg32/scaled.php?server=32&filename=ffmulticonverterimage1.png&res=medium)
 
-![FF Multi Converter - image2](http://desmond.imageshack.us/Himg401/scaled.php?server=401&filename=ffmulticonverter2.png&res=medium)
+![ffmulticonverter-image2](http://desmond.imageshack.us/Himg88/scaled.php?server=88&filename=ffmulticonveterimage2.png&res=medium)

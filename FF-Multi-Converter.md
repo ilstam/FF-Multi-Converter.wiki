@@ -8,7 +8,7 @@ H εφαρμογή είναι διαθέσιμη μόνο σε συστήματ�
 ## Απαιτήσεις
 Python2, PyQt4, ffmpeg, unoconv, Open/Libre office
 
-Σε σύστηματα με Ubuntu όπου η python και το LibreOffice είναι ήδη εγκατεστημένα για εγκατάσταση των υπόλοιπων εξαρτήσεων δίνουμε:
+Σε σύστηματα με Ubuntu όπου python, PIL και LibreOffice είναι ήδη εγκατεστημένα, για εγκατάσταση των υπόλοιπων εξαρτήσεων δίνουμε:
 
 `sudo apt-get install python-qt4 ffmpeg unoconv`
 

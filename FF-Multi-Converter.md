@@ -4,7 +4,7 @@
 
 H εφαρμογή είναι διαθέσιμη μόνο σε συστήματα Linux.
 
-Υποστηριζόμενες επεκτάσεις: [https://github.com/Ilias95/FF-Multi-Converter/wiki/Υποστηριζόμενες-επεκτάσεις](https://github.com/Ilias95/FF-Multi-Converter/wiki/%CE%A5%CF%80%CE%BF%CF%83%CF%84%CE%B7%CF%81%CE%B9%CE%B6%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B5%CF%80%CE%B5%CE%BA%CF%84%CE%AC%CF%83%CE%B5%CE%B9%CF%82)
+Υποστηριζόμενες επεκτάσεις: https://github.com/Ilias95/FF-Multi-Converter/wiki/Supported-formats
 ## Απαιτήσεις
 Python2, PyQt4, PIL, ffmpeg, unoconv, Open/Libre office
 

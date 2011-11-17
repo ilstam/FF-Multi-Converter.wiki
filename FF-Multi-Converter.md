@@ -1,37 +1,43 @@
 ![FF Multi Converter logo](http://desmond.imageshack.us/Himg221/scaled.php?server=221&filename=ffmulticonverter.png&res=medium)
 
-Ο FF Multi Converter είναι μια γραφική εφαρμογή γραμμένη σε Python2 και PyQt4 με την οποία μπορείτε να μετατρέψετε αρχεία Video, Ήχου, Εικόνας και Έγγραφα κειμένου σε διάφορες διαφορετικές επεκτάσεις. Το πρόγραμμα χρησιμοποιεί και συνδυάζει τον ffmpeg (για αρχεία Video/Ήχου), την βιβλιοθήκη PIL (για μετατροπές εικόνων) καθώς και την σουίτα Open/Libre office μέσω του unoconv (για έγγραφα κειμένου). Διαθέσιμη δυνατότητα μετατροπής αρχείων αναδρομικά, ίδιου τύπου ή ίδιας κατάληξης.
+FF Multi Converter is a GUI application that converts multiple file formats to different extensions ,
+using and combining other programs. The application supports Audio, Video, Image and Document file formats.
+It uses ffmpeg for audio/video files, unoconv for document files (which uses the OpenOffice's UNO bindings) 
+and PIL library for image file convertions. It also offers recursively conversions (same type or extension).
 
-H εφαρμογή είναι διαθέσιμη μόνο σε συστήματα Linux.
+The application is available for Linux platforms only.
 
-Υποστηριζόμενες επεκτάσεις: https://github.com/Ilias95/FF-Multi-Converter/wiki/Supported-formats
-## Απαιτήσεις
-Python2, PyQt4, PIL, ffmpeg, unoconv, Open/Libre office
+Supported formats: https://github.com/Ilias95/FF-Multi-Converter/wiki/Supported-formats
+## Requirements and Dependencies
+To run this program you need:
+python 2.7, PyQt4
 
-Σε σύστηματα με Ubuntu όπου python, PIL και LibreOffice είναι ήδη εγκατεστημένα, για εγκατάσταση των υπόλοιπων εξαρτήσεων δίνουμε:
+Dependencies:
+Python Imaging Library (PIL), ffmpeg, unoconv, Open/Libre office suite
 
+The program does NOT require all dependencies to run. 
+E.g. you can run the application even if you don't have PIL installed, but you will be able to convert
+any other types except image files.
+
+In an Ubuntu system you can install all requirements and dependencies with the command:
 `sudo apt-get install python-qt4 ffmpeg unoconv`
 
-Να σημειωθεί ότι δεν είναι όλες οι εξαρτήσεις απαραίτητες για την λειτουργία του προγράμματος!
-Πχ. αν δεν έχετε εγκατεστημένο το unoconv μπορείτε να κάνετε μετατροπές εικόνας, ήχου, video αλλά δεν θα μπορείτε να μετατρέψετε έγγραφα κειμένου μέχρι να το εγκαταστήσετε.
+Python, PIL and OpenOffice are already installed.
 
-## Λήψη και εγκατάσταση
+## Download and install
 
-Λήψη από: https://github.com/Ilias95/FF-Multi-Converter/tarball/master και αφού μεταβείτε στον κατάλογο του προγράμματος εκτελείτε: `sudo ./setup.py install`
+Download: http://pypi.python.org/pypi/ffmulticonverter/1.1.0
 
-Εναλλακτικά εκτελείτε την παρακάτω εντολή σε μία γραμμή:
+You don't have to compile the program. 
+From application's directory just run:
+`sudo ./setup.py install`
 
-`cd ; rm -rf Ilias95-FF-Multi* ; wget https://github.com/Ilias95/FF-Multi-Converter/tarball/master -O ffmulticonverter1.0.tar.gz ; tar xzf ffmulticonverter1.0.tar.gz ; cd Ilias95-FF-Multi* ; sudo ./setup.py install`
+You will find it at at Applications menu in Gnome/Unity or you can execute from terminal by typing ffmulticonverter.
 
-Θα βρείτε την εφαρμογή στο μενού Εφαρμογές του Gnome/Unity ή εκτελείτε δίνοντας ffmulticonverter σε τερματικό.
 ## Free Software
 
-* Copyright (C) 2011 Ηλίας Σταμάτης < il.stam@yahoo.gr > 
-* Άδεια χρήσης: [GPL 3](http://www.gnu.org/copyleft/gpl.html)
-* Κώδικας: https://github.com/Ilias95/FF-Multi-Converter
+* Copyright (C) 2011 Ilias Stamatis < stamatis.iliass@gmail.com > 
+* License: [GPL 3](http://www.gnu.org/copyleft/gpl.html)
+* Source code: https://github.com/Ilias95/FF-Multi-Converter
 
-Current Version: 1.0.2
-
-![ffmulticonverter-image1](http://desmond.imageshack.us/Himg32/scaled.php?server=32&filename=ffmulticonverterimage1.png&res=medium)
-
-![ffmulticonverter-image2](http://desmond.imageshack.us/Himg88/scaled.php?server=88&filename=ffmulticonveterimage2.png&res=medium)
+Current Version: 1.1.0

@@ -11,7 +11,7 @@ Supported formats: https://github.com/Ilias95/FF-Multi-Converter/wiki/Supported-
 ## Requirements and Dependencies
 To run this program you need: python 2, PyQt4
 
-Dependencies: Python Imaging Library (PIL), ffmpeg, unoconv, Open/Libre office suite
+Dependencies: Python Imaging Library (PIL), FFmpeg, unoconv, Open/Libre office suite
 
 The program does NOT require all dependencies to run. 
 E.g. you can run the application even if you don't have PIL installed, but you will be able to convert
@@ -39,3 +39,7 @@ You will find it at at Applications menu in Gnome/Unity or you can execute from 
 * Source code: https://github.com/Ilias95/FF-Multi-Converter
 
 Current Version: 1.1.0
+
+![ffmulticonverter-image1](http://desmond.imageshack.us/Himg10/scaled.php?server=10&filename=ffmulticonverterimage1.png&res=medium)
+
+![ffmulticonverter-image3](http://desmond.imageshack.us/Himg11/scaled.php?server=11&filename=ffmulticonverterimage3.png&res=medium)

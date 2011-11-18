@@ -25,7 +25,7 @@ Python, PIL and OpenOffice are already installed.
 
 ## Download and install
 
-Download: http://pypi.python.org/pypi/ffmulticonverter/1.1.0
+Download: http://pypi.python.org/pypi/ffmulticonverter/1.1.1
 
 You don't have to compile the program. 
 From application's directory just run: `sudo ./setup.py install`

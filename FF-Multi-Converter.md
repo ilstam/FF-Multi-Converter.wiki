@@ -38,8 +38,6 @@ You will find it at at Applications menu in Gnome/Unity or you can execute from 
 * License: [GPL 3](http://www.gnu.org/copyleft/gpl.html)
 * Source code: https://github.com/Ilias95/FF-Multi-Converter
 
-Current Version: 1.1.0
-
 ![ffmulticonverter-image1](http://desmond.imageshack.us/Himg10/scaled.php?server=10&filename=ffmulticonverterimage1.png&res=medium)
 
 ![ffmulticonverter-image3](http://desmond.imageshack.us/Himg11/scaled.php?server=11&filename=ffmulticonverterimage3.png&res=medium)

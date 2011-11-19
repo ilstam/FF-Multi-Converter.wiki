@@ -41,4 +41,4 @@ You will find it at at Applications menu in Gnome/Unity or you can execute from 
 
 ![ffmulticonverter-image1](http://desmond.imageshack.us/Himg10/scaled.php?server=10&filename=ffmulticonverterimage1.png&res=medium)
 
-![ffmulticonverter-image3](http://desmond.imageshack.us/Himg11/scaled.php?server=11&filename=ffmulticonverterimage3.png&res=medium)
+![ffmulticonverter-image2](http://desmond.imageshack.us/Himg233/scaled.php?server=233&filename=ffmulticonverterimage2.png&res=medium)

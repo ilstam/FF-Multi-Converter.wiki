@@ -34,3 +34,10 @@ You don't have to compile the program.
 From application's directory just run as root: `./setup.py install`
 
 You will find it at at Applications menu in Gnome/Unity or you can execute from terminal by typing ffmulticonverter.
+
+## Translations
+
+At this moment FF Multi Converter is translated to just one language.
+
+If you want to contribute with a translation to your local language check:
+[FF-Multi-Converter/wiki/Translations](https://github.com/Ilias95/FF-Multi-Converter/wiki/Translations)

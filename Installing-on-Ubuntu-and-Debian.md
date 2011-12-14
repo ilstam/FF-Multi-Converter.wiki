@@ -1,6 +1,6 @@
 ## Stable release
 
-Open a terminal and enter: 
+To add the ppa to your system resources and install ffmulticonverter, open a terminal and enter: 
 
 `sudo add-apt-repository ppa:ffmulticonverter/stable`
 

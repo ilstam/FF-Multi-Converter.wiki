@@ -25,15 +25,18 @@ Python, PIL and OpenOffice are already installed.
 
 ## Download and install
 
-* Linux: http://pypi.python.org/pypi/ffmulticonverter
-* AUR package - stable version: https://aur.archlinux.org/packages.php?ID=54114
-* AUR package - development version : https://aur.archlinux.org/packages.php?ID=54117
-* Mac OS X: http://code.activestate.com/pypm/ffmulticonverter/
+### Stable
+* Ubuntu: https://github.com/Ilias95/FF-Multi-Converter/wiki/Installing-on-Ubuntu-and-Debian
+* Arch Linux: https://aur.archlinux.org/packages.php?ID=54114
+* Source: http://pypi.python.org/pypi/ffmulticonverter
 
-You don't have to compile the program. 
-From application's directory just run as root: `./setup.py install`
+### Development
+* Ubuntu: https://github.com/Ilias95/FF-Multi-Converter/wiki/Installing-on-Ubuntu-and-Debian
+* Arch Linux: https://aur.archlinux.org/packages.php?ID=54117
 
-You will find it at at Applications menu in Gnome/Unity or you can execute from terminal by typing ffmulticonverter.
+You can create a clone of the ffmulticonverter repository hosted at github with the command:
+
+`git clone git://github.com/Ilias95/FF-Multi-Converter.git`
 
 ## Translations
 

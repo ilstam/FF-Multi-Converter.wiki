@@ -1,5 +1,3 @@
-# Adding ffmulticonverter ppa to your software resources
-
 ## Stable release
 
 Open a terminal and enter: 

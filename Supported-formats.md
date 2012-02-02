@@ -1,18 +1,18 @@
 **Video formats:**
 
-* asf, avi, dvd, flv, mkv, mmf, mov, mp4, mpeg, ogg, psp, vob, webm, wma, wmv                             
+* asf, avi, dvd, flv, m1v, m2t, m2v, mkv, mov, mp4, mpeg, mpg, ogg, ogv, psp, rm, ts, vob, webm, wma, wmv                            
 
 **Video to Audio formats:**
 
-* aac, ac3, aiff, au, flac, mp2 , wav
+* aac, ac3, aiff, au, flac, mp2, wav
 
 **Audio formats:**
 
-* aac, ac3, aiff, amr, asf, au, avi, dvd, flac, flv, m4a, m4v, mmf, mov, mp2, mp3, mp4, mpeg, ogg, rm, vob, wav, webm, wma 
+* aac, ac3, afc, aifc, aiff, amr, asf, au, avi, dvd, flac, flv, m4a, m4v, mka, mmf, mov, mp2, mp3, mp4, mpeg, ogg, ra, rm, spx, vob, wav, webm, wma
 
 **Image formats:**
 
-* bmp, eps, gif, jpeg, pcx, pdf, png, ppm, tif, tga
+* aai, bmp, cgm, dcm, dpx, emf, eps, fpx, gif, jbig, jng, jpeg, mrsid, p7, pdf, picon, png, ppm, psd, rad, tga, tif, webp, wpg, xpm
 
 **Document file formats:**
 

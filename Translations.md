@@ -1,6 +1,6 @@
 ## Translate FF Multi Converter
 
-Do you want to contribute with a translation to your local language? Nice!
+Do you want to contribute with a translation in your local language? Nice!
 
 The process is easy: 
 

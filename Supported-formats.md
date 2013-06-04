@@ -2,7 +2,7 @@
 
 * aac, ac3, afc, aiff, amr, asf, au, avi, dvd, flac, flv, mka, mkv, mmf, mov, mp3, mp4, mpg, ogg, ogv, psp, rm, spx, vob, wav, webm, wma, wmv
 
-And any other format supported by ffmpeg.
+And any other format supported by ffmpeg/avconv.
 
 **Image formats:**
 

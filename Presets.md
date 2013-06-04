@@ -12,8 +12,10 @@ This option will replace all your current presets with the presets that will be 
 You can always take a backup of your presets by exporting them in order to restore them later with the import option.
 
 ### Reset
+This option will delete your current presets and restore the defaults provided officially. Again be careful.
 
 ### Synchronize
+It is recommended to make a presets synchronization for each new version of FF Multi Converter. That means to merge your current presets with the default presets provided by the program. Presets can be added or edited by version to version and this option will help you to stay up-to-date without loosing your own presets. Again you better take a backup before attempting synchronization.
 
 ### Remove old
 

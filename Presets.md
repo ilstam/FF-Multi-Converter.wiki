@@ -6,8 +6,10 @@ Audio/video presets are predefined settings for ffmpeg/avconv. There are presets
 All available preset options are described below.
 
 ### Import
+This option will replace all your current presets with the presets that will be found on the imported file. Be careful with this option because it can cause loss of data. Before attempting to import a file, be sure that you really don't need your current presets or even better backup them.
 
 ### Export (Backup)
+You can always take a backup of your presets by exporting them in order to restore them later with the import option.
 
 ### Reset
 

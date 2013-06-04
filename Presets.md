@@ -23,6 +23,6 @@ This option will remove all presets with an __OLD prefix in their name that resu
 ***
 
 ### Suggest Presets
-We’re hoping to extend the default presets list with new presets for all conversion types. Please send us yours! If you created or found a preset and you think is useful, it's good to share it with others and make it one of the default presets.
+We’re hoping to extend the default presets list with new presets for all conversion types. Please send us yours! If you created or found a preset and you think it's useful, it's good to share it with others and make it one of the default presets.
 
 Just fork the project, add your presets and make a pull request, submit a patch or open an issue requesting new presets addition. We'll evaluate it and hopefully merge it.

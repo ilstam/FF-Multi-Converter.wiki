@@ -1,3 +1,10 @@
+**Contents**
+
+1. [Stable release](#stable-release)
+* [Development release](#development-release)
+* [Install without optional dependencies](#install-without-optional-dependencies)
+* [Links](#links)
+
 ## Stable release
 
 To add the ppa to your system resources and install ffmulticonverter, open a terminal and type: 

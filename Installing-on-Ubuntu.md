@@ -8,17 +8,24 @@ To add the ppa to your system resources and install ffmulticonverter, open a ter
 
 `sudo apt-get install ffmulticonverter`
 
-By default ffmulticonverter will bring all of its optional dependencies (ffmpeg, pythonmagick, unoconv) as well.
+## Development release
 
-If you wish, you can install ffmulticonverter alone and then install only the optional dependencies you like manually:
+Just change ppa name to `ppa:ffmulticonverter/unstable` and type the same commands as above.
+
+## Install without optional dependencies
+
+By default ffmulticonverter will bring all of its optional dependencies (ffmpeg, imagemagick, unoconv) as well.
+
+If you wish, you can install ffmulticonverter alone:
 
 `sudo apt-get install --no-install-recommends ffmulticonverter`
 
 Then you can install the rest of the dependencies separately, depending on what you want to convert:
- * If you wish to convert videos, install ffmpeg: `sudo apt-get install ffmpeg`
- * If you wish to convert documents, install unoconv: `sudo apt-get install unoconv`
- * If you wish to convert images, install python imagemagick: `sudo apt-get install python-pythonmagick`
+ * For video conversions: `sudo apt-get install ffmpeg`
+ * For image conversions: `sudo apt-get install imagemagick`
+ * For document conversions: `sudo apt-get install unoconv`
 
-## Development release
+## Links
 
-Just change ppa name to `ppa:ffmulticonverter/unstable` and type the same commands as above.
+ * http://ppa.launchpad.net/ffmulticonverter/stable/ubuntu/pool/main/f/ffmulticonverter/
+ * http://ppa.launchpad.net/ffmulticonverter/unstable/ubuntu/pool/main/f/ffmulticonverter/

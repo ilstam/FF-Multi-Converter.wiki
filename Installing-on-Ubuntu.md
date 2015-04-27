@@ -3,6 +3,7 @@
 1. [Stable release](#stable-release)
 * [Development release](#development-release)
 * [Install without optional dependencies](#install-without-optional-dependencies)
+* [Uninstall and remove ppa](#uninstall-and-remove-ppa)
 * [Links](#links)
 
 ## Stable release
@@ -31,6 +32,12 @@ Then you can install the rest of the dependencies separately, depending on what 
  * For video conversions: `sudo apt-get install ffmpeg`
  * For image conversions: `sudo apt-get install imagemagick`
  * For document conversions: `sudo apt-get install unoconv`
+
+## Uninstall and remove ppa
+
+`sudo apt-get autoremove ffmulticonverter`
+
+`sudo add-apt-repository --remove ppa:ffmulticonverter/stable`
 
 ## Links
 

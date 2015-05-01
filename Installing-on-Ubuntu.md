@@ -6,6 +6,14 @@
 * [Uninstall and remove ppa](#uninstall-and-remove-ppa)
 * [Links](#links)
 
+**Note:**
+
+Unfortunately, no packages are available for vivid (15.04) at the moment.
+The following ppas are working fine on older ubuntu versions, but provide outdated ffmulticonverter versions.
+Consider installing from source instead.
+
+We' re in need of a new Ubuntu packager.
+
 ## Stable release
 
 To add the ppa to your system resources and install ffmulticonverter, open a terminal and type: 

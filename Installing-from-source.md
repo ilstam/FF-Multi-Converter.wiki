@@ -1,3 +1,10 @@
+**Contents**
+
+1. [Obtain a tarball](#obtain-a-tarball)
+* [Install the dependencies](#install-the-dependencies)
+* [Install](#install)
+* [Uninstall](#uninstall)
+
 ## Obtain a tarball
 
 You should first obtain a tarball with the project source from sourceforge.

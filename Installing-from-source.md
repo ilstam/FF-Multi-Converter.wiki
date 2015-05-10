@@ -14,7 +14,7 @@ The program actually only needs `python3-pyqt4` to run. Then, you could install 
 
 Install these packages from your distribution's package manager.
 
-## Install from source
+## Install
 
 From application's directory just run as root:
 

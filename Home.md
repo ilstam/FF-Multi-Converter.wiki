@@ -4,6 +4,7 @@ FF Multi Converter is a simple graphical application which enables you to conver
 
 ## Pages
 
+* **[Installing from source](https://github.com/Ilias95/FF-Multi-Converter/wiki/Installing-from-source)**
 * **[Installing on Ubuntu](https://github.com/Ilias95/FF-Multi-Converter/wiki/Installing-on-Ubuntu)**
 * **[Supported formats](https://github.com/Ilias95/FF-Multi-Converter/wiki/Supported-formats)**
 * **[Presets](https://github.com/Ilias95/FF-Multi-Converter/wiki/Presets)**

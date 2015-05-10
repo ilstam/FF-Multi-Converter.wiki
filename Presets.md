@@ -1,3 +1,12 @@
+**Contents**
+
+1. [Import](#import)
+* [Export (Backup)](#export-backup)
+* [Reset](#reset)
+* [Synchronize](#synchronize)
+* [Remove old](#remove-old)
+* [Suggest Presets](#suggest-presets)
+
 Audio/video presets are predefined settings for ffmpeg/avconv. There are presets for various conversion types depending on the desired output quality, different devices, etc. FF Multi Converter uses the latest version of presets provided by the WinFF project (libfaac version) plus some extra presets. Users can add presets, edit or delete any of the defaults and even create their own presets versions. User presets are located at `~/.config/ffmulticonverter/presets.xml` while default presets can be found at `/usr/share/ffmulticonverter/presets.xml` (or at /usr/local/share/ depending on Linux distro).
 
 * FF Multi Converter default presets: https://github.com/Ilias95/FF-Multi-Converter/blob/master/share/presets.xml

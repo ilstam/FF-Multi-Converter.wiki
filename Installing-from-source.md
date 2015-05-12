@@ -17,7 +17,7 @@ Just download and extract the desired version.
 
 ## Install the dependencies
 
-The program actually only needs `python3-pyqt4` to run. Then, you could install the optional dependencies, depending on what you want to convert. `ffmpeg` for video conversions, `imagemagick` for image conversions and `unoconv` for document conversions.
+The program actually only needs `python3-pyqt4` to run. Then, you should install the optional dependencies, depending on what you want to convert. `ffmpeg` for video conversions, `imagemagick` for image conversions and `unoconv` for document conversions.
 
 Install these packages from your distribution's package manager.
 

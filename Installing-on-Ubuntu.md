@@ -10,7 +10,7 @@
 
 Unfortunately, no packages are available for vivid (15.04) at the moment.
 The following ppas are working fine on older ubuntu versions, but provide outdated ffmulticonverter versions.
-Consider installing from source instead.
+Consider [installing from source](https://github.com/Ilias95/FF-Multi-Converter/wiki/Installing-from-source) instead.
 
 We' re in need of a new Ubuntu packager.
 

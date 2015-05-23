@@ -1,6 +1,7 @@
 **Contents**
 
-1. [Stable release](#stable-release)
+1. [Ubuntu Vivid build](#ubuntu-vivid-build)
+* [Stable release](#stable-release)
 * [Development release](#development-release)
 * [Install without optional dependencies](#install-without-optional-dependencies)
 * [Uninstall and remove ppa](#uninstall-and-remove-ppa)
@@ -8,11 +9,12 @@
 
 **Note:**
 
-Unfortunately, no packages are available for vivid (15.04) at the moment.
-The following ppas are working fine on older ubuntu versions, but provide outdated ffmulticonverter versions.
-Consider [installing from source](https://github.com/Ilias95/FF-Multi-Converter/wiki/Installing-from-source) instead.
+The stable/unstable ppas are working fine on ubuntu versions before vivid, but provide outdated ffmulticonverter versions. In that case, consider [installing from source](https://github.com/Ilias95/FF-Multi-Converter/wiki/Installing-from-source) instead.
 
-We' re in need of a new Ubuntu packager.
+## Ubuntu Vivid build
+There's a build availale for the latest (15.04) Ubuntu version, on launchpad: https://launchpad.net/~anton50489/+archive/ubuntu/test-updates/+build/7385760
+
+Just download the [deb](https://launchpad.net/~anton50489/+archive/ubuntu/test-updates/+build/7385760/+files/ffmulticonverter_1.7.0%7Ebuild1_all.deb) package, open it with Software Center and install it as usual.
 
 ## Stable release
 

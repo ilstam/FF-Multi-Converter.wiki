@@ -23,7 +23,7 @@ Install these packages from your distribution's package manager.
 
 ## Install
 
-From application's directory just run as root:
+From the application's directory just run as root:
 
 `python3 setup.py install`
 

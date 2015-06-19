@@ -12,7 +12,7 @@
 The stable/unstable ppas are working fine on ubuntu versions before vivid, but provide outdated ffmulticonverter versions. In that case, consider [installing from source](https://github.com/Ilias95/FF-Multi-Converter/wiki/Installing-from-source) instead.
 
 ## Ubuntu Vivid build
-There's a build availale for the latest (15.04) Ubuntu version, on launchpad: https://launchpad.net/~anton50489/+archive/ubuntu/test-updates/+build/7385760
+There's a build of 1.7.0 availale for the latest (15.04) Ubuntu version, on launchpad: https://launchpad.net/~anton50489/+archive/ubuntu/test-updates/+build/7385760
 
 Just download the [deb](https://launchpad.net/~anton50489/+archive/ubuntu/test-updates/+build/7385760/+files/ffmulticonverter_1.7.0%7Ebuild1_all.deb) package, open it with Software Center and install it as usual.
 

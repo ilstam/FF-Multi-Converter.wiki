@@ -6,7 +6,7 @@
 
 ## Installation
 
-To add the available ppa to your system resources and install ffmulticonverter, open a terminal and type: 
+To add the available ppa to your system and install ffmulticonverter, open a terminal and type: 
 
 `sudo add-apt-repository ppa:anton+/photo-video-apps`
 

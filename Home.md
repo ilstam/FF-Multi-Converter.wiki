@@ -1,6 +1,12 @@
 Welcome to the FF Multi Converter wiki!
 
-FF Multi Converter is a simple graphical application which enables you to convert audio, video, image and document files between all popular formats, using and combining other programs. It uses ffmpeg for audio/video files, unoconv for document files and PythonMagick library for image file conversions.
+FF Multi Converter is a simple graphical application for Linux which enables you to convert audio, video, image and document files between all popular formats, by utilizing other programs. It uses [FFmpeg](https://ffmpeg.org/) for audio/video files, [unoconv](http://dag.wiee.rs/home-made/unoconv/) for document files and [ImageMagick](http://www.imagemagick.org/script/index.php) for image conversions. 
+
+The goal of FF Multi Converter is to gather the most popular multimedia types in one application and provide conversion options for them easily through a user-friendly interface.
+
+The application is written in python3 and PyQt5.
+All code is licensed under the GNU General Public License, version 3.
+FF Multi Converter is free software - software that respects your freedom.
 
 ## Pages
 

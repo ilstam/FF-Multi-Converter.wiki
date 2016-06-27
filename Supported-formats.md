@@ -1,26 +1,15 @@
 **Audio/Video formats:**
 
-* aac, ac3, afc, aiff, amr, asf, au, avi, dvd, flac, flv, mka, mkv, mmf, mov, mp3, mp4, mpg, ogg, ogv, psp, rm, spx, vob, wav, webm, wma, wmv
-
-And any other format supported by ffmpeg.
+Any format supported by ffmpeg: https://www.ffmpeg.org/general.html#File-Formats
 
 **Image formats:**
 
-* bmp, cgm, dpx, emf, eps, fpx, gif, jbig, jng, jpeg, mrsid, p7, pdf, picon, png, ppm, psd, rad, tga, tif, webp, xpm
-
-And any other format supported by ImageMagick.
+Any format supported by ImageMagick: http://www.imagemagick.org/script/formats.php
 
 **Document file formats:**
 
-* doc -> odt, pdf
-* html -> odt
-* odp -> pdf, ppt
-* ods -> pdf
-* odt -> doc, html, pdf, rtf, sxw, txt, xml
-* ppt -> odp
-* rtf -> odt
-* sdw -> odt
-* sxw -> odt
-* txt -> odt
-* xls -> ods
-* xml -> doc, odt, pdf
+Any format supported by unoconv: http://dag.wiee.rs/home-made/unoconv/
+
+## Add more file extensions to the GUI
+
+By default the application will only show you a few popular file extensions in the relevant drop-down box of each file type. If your needs are beyond these formats, just go to preferences and manually add more file extensions (one per line). These file extensions will appear to the drop-down boxes from now on. Keep in mind, that the extensions you add should be supported by the corresponding program as well, otherwise the conversions will fail.
